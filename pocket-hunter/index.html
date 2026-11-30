@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocket Hunter – Support</title>
+<meta name="description" content="Help and contact for Pocket Hunter, a pixel-art idle monster-hunting game by Variette Studios.">
+<link rel="icon" href="favicon.png">
+<style>
+  :root {
+    --bg: #f6f4ee;
+    --card: #ffffff;
+    --fg: #23281f;
+    --muted: #5d6656;
+    --accent: #256628;
+    --rule: #dcdccf;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #151a14;
+      --card: #1d241b;
+      --fg: #e6eadf;
+      --muted: #a3ad98;
+      --accent: #7fc77f;
+      --rule: #33402f;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: 48px 16px 64px;
+  }
+  main { max-width: 40rem; margin: 0 auto; display: grid; gap: 24px; }
+  h1 { font-size: 2.2rem; line-height: 1.15; margin: 0; color: var(--accent); }
+  .tag { color: var(--muted); margin: 4px 0 0; }
+  h2 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0 0 8px; }
+  .game {
+    display: flex; gap: 16px; align-items: center;
+    background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 16px;
+  }
+  .game img { width: 64px; height: 64px; border-radius: 14px; image-rendering: pixelated; flex: none; }
+  .game h3 { margin: 0; font-size: 1.15rem; }
+  .game p { margin: 2px 0 0; color: var(--muted); }
+  .game div { min-width: 0; }
+  a { color: var(--accent); }
+  .card { background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 16px 20px; }
+  .card h3 { margin: 0 0 4px; font-size: 1.05rem; }
+  .card p { margin: 0; }
+  .hero { display: flex; gap: 16px; align-items: center; }
+  .hero img { width: 72px; height: 72px; border-radius: 16px; image-rendering: pixelated; flex: none; }
+  .mail { font-size: 1.15rem; font-weight: 600; word-break: break-all; }
+  footer { color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <img src="favicon.png" alt="Pocket Hunter icon">
+    <div>
+      <h1>Pocket Hunter</h1>
+      <p class="tag">A pixel-art idle monster-hunting adventure by Variette Studios.</p>
+    </div>
+  </header>
+
+  <section>
+    <h2>Contact support</h2>
+    <div class="card">
+      <p>Found a bug, lost progress, or have a question? Email us and we'll get back to you, usually within a few days.</p>
+      <p style="margin-top:10px"><a class="mail" href="mailto:VarietteStudios@gmail.com?subject=Pocket%20Hunter%20support">VarietteStudios@gmail.com</a></p>
+      <p style="margin-top:10px">You can also send feedback from inside the game: <b>Settings → Submit Feedback</b>. It includes your game version and device, which helps us find problems faster.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Common questions</h2>
+    <div style="display:grid;gap:12px">
+      <div class="card"><h3>How do I keep my progress on a new phone?</h3>
+        <p>Sign in under <b>Menu → Account</b> (Apple, Google or email). Your save is backed up to the cloud and loads when you sign in on another device.</p></div>
+      <div class="card"><h3>How do I delete my account and data?</h3>
+        <p>Open <b>Menu → Account → Delete Account</b>. This removes your online account and cloud save. Your game on the device is kept. You can also email us to ask for deletion.</p></div>
+      <div class="card"><h3>Do I need to watch ads?</h3>
+        <p>No. Ads are optional: they only play when you choose an ad reward, such as doubling offline earnings.</p></div>
+      <div class="card"><h3>Does the game keep going while I'm away?</h3>
+        <p>Yes. Your Hunters keep farming while the app is closed, and you collect the gold and materials when you come back.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Legal</h2>
+    <p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a></p>
+  </section>
+
+  <footer>© 2026 Variette Studios · <a href="../">Variette Studios home</a></footer>
+</main>
+</body>
+</html>
